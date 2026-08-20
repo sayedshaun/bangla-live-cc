@@ -1,0 +1,26 @@
+# The baked model — 94 MB of weights, fetched at build time, never committed.
+model/
+*.onnx
+*.tar.bz2
+
+# Runtime logs (src/core/logging.py writes here)
+.logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
